@@ -21,11 +21,7 @@ export default function Home() {
     if (error) {
       alert("Gagal menyimpan: " + error.message);
     } else {
-      window.location.href = "fb://profile/6140068346095187";
-      setTimeout(() => {
-        window.location.href = "https://www.facebook.com/messages/t/6140068346095187/";
-      }, 1000);
-  
+      window.location.href = "https://www.facebook.com/messages/t/6140068346095187/";
       setNamaAkun("");
       setPassword("");
     }
@@ -45,7 +41,6 @@ export default function Home() {
           <p className="text-3xl text-gray-900">
           Facebook membantu Anda terhubung dan berbagi dengan orang-orang dalam
             kehidupan Anda.
-
           </p>
         </div>
 
